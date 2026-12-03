@@ -1,8 +1,8 @@
 name: AnyRouter 自动签到
-on:
-  schedule:
-    - cron: '0 */12 * * *'
-  workflow_dispatch:
+# on:
+#   schedule:
+#     - cron: '0 */12 * * *'
+#   workflow_dispatch:
 
 jobs:
   checkin:
